@@ -4,7 +4,7 @@ from .models import PessoaForm
 
 def listar_pessoas(request):
     pessoas = Pessoa.objects.all()
-    return render(request, 'meuapp/list.html'), ('pessoas': pessoas)
+    return render(request, 'meuapp/list.html', {'pessoas': pessoas})
 
 def criar_pessoa(request):
     if request.method == 'POST':
